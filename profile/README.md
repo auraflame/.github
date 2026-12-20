@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔥 AuraFlame · 灵烨工作室
+# 🔥 AuraFlame · 烨彤网络科技
 
 ### 烨烨生辉，灵动如火。Light up your digital life, one tool at a time.
 
@@ -16,8 +16,7 @@
 
 | 产品 | 类型 | 简介 |
 |---|---|---|
-| **aurashell 灵烨桌面** | Windows 桌面 | 桌面级 Dashboard，Rust + Tauri · [aurashell.dev](https://aurashell.dev) |
-| **TaLoCard (MysticTarot)** | Web 应用 | AI 塔罗占卜，3D 动效 + OpenAI 解读 · [aurashell.dev/mystic-tarot](https://aurashell.dev/mystic-tarot) |
+| **Mystic Journey (TaLoCard)** | Web 应用 | AI 塔罗体验，3D 动效 + AI 个性化解读 · [tarot.auraflame.tech](https://tarot.auraflame.tech) |
 | **TabScribe** | Chrome 扩展 | 一键复制/导出标签页为 Markdown / JSON / HTML · [GitHub](https://github.com/auraflame/tabscribe) |
 | **chrom-store-craft** | Web 工具 | Chrome 商店素材生成：图标全尺寸 + 截图批量转换 · [GitHub](https://github.com/auraflame/chrom-store-craft) |
 
@@ -30,11 +29,11 @@
 
 ### 🛠️ 技术栈
 
-`Rust` · `Tauri` · `TypeScript` · `Astro` · `Vue 3` · `Nuxt 3` · `React` · `Electron` · `Chrome Extension` · `Web`
+`TypeScript` · `Astro` · `Vue 3` · `Nuxt 3` · `React` · `Electron` · `Chrome Extension` · `Web`
 
 ### 📫 联系
 
-- 官网：[auraflame.tech](https://auraflame.tech)（建设中）
+- 官网：[auraflame.tech](https://auraflame.tech)
 - 邮箱：dev@auraflame.tech
 
 ---
