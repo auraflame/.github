@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔥 AuraFlame · 烨彤网络科技
+# 🔥 AuraFlame
 
 ### 烨烨生辉，灵动如火。Light up your digital life, one tool at a time.
 
@@ -8,7 +8,6 @@
 
 独立的小型 **AI 公司**。
 做 **Chrome 浏览器插件** 和 **Web 端小工具**。
-商业模式：免费起量 → 轻订阅 + 广告。
 
 ---
 
